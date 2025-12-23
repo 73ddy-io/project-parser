@@ -1,0 +1,45 @@
+{
+  "skip_folders": [
+    "node_modules",
+    "dist",
+    "build",
+    ".git",
+    "__pycache__",
+    "venv",
+    ".env",
+	".idea"
+  ],
+  "skip_extensions": [
+	".lastbuildstate",
+	".idb",
+	".obj",
+	".sln",
+	".vcxproj",
+	".filters",
+	".exe",
+	".recipe",
+	".pdb",
+	".ilk",
+    ".jpg",
+    ".png",
+    ".gif",
+    ".pdf",
+    ".zip",
+    ".exe",
+    ".pyc",
+    ".log",
+	".tlog",
+    ".tsbuildinfo"
+  ],
+  "skip_files": [
+    ".gitignore",
+    ".gitattributes",
+    "package-lock.json",
+    "output.css",
+    ".env",
+    "runtime.d.ts",
+    "runtime.js",
+	".git",
+	"LICENSE"
+  ]
+}
